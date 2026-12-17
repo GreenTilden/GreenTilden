@@ -15,6 +15,9 @@ nothing merges until the second one is done.
   GPU, emits to the open PyLabRobot API.
 - **[dacumen](https://github.com/GreenTilden/dacumen)**: the working rhythm I use with Claude Code
   every day, packaged so someone else can install it. Build, adversarial verify, consolidate.
+- **[ticket-flow-kit](https://github.com/GreenTilden/ticket-flow-kit)**: how I work a client's ticket
+  queue alone. Retros, an append-only backlog, a built knowledge base, and an audit that checks
+  they agree.
 - **[bubble-wand](https://github.com/GreenTilden/bubble-wand)**: a self-hosted bridge that lets a
   Wear OS watch drive Claude Code sessions. Your key and your code stay on your machine.
 
